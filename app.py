@@ -73,12 +73,7 @@ PRODUCTS = {
 # --- Sidebar: Config & Product Selection ---
 with st.sidebar:
     st.title("⚙️ Setup")
-    api_key = st.text_input(
-        "Gemini API Key",
-        value=os.environ.get("GEMINI_API_KEY", ""),
-        type="password",
-        help="Get a free key at aistudio.google.com"
-    )
+    api_key = st.secrets.get("GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY", "")
     selected_name = st.selectbox("Select Demo Product", list(PRODUCTS.keys()))
     product = PRODUCTS[selected_name]
 
