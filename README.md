@@ -3,9 +3,6 @@
 **A context-aware pre-sales reasoning layer for D2C e-commerce.**  
 *Working Prototype & Proposal for BiteSpeed's AI Website, WhatsApp & Instagram Agents.*
 
-[!(https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://truecheck-ai-eppphuxa82ygz6euzzmr6v.streamlit.app/)
-[![GitHub Repo](https://img.shields.io/badge/Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Riyanka2003/truecheck-ai.git)
-
 - **Live Demo:** https://truecheck-ai-eppphuxa82ygz6euzzmr6v.streamlit.app/
 
 ---
